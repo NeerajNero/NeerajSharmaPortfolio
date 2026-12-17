@@ -83,6 +83,11 @@ export function PlayerCard() {
 
           <p className="max-w-[70ch]">{identity.oneLiner}</p>
 
+          <div className="max-w-[70ch]">
+            <p className="text-[13px] text-muted">Beyond code</p>
+            <p>{identity.creativeInterests}</p>
+          </div>
+
           <ul className="flex flex-wrap gap-5 text-[13px]">
             <li>
               <a href={links.github} rel="me noopener">
@@ -99,6 +104,11 @@ export function PlayerCard() {
                 Résumé
               </a>
             </li>
+            {links.youtube ? (
+              <li>
+                <a href={links.youtube} rel="me noopener">YouTube</a>
+              </li>
+            ) : null}
           </ul>
         </div>
       </div>

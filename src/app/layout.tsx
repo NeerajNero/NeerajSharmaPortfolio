@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Press_Start_2P } from "next/font/google";
+import localFont from "next/font/local";
 import { AchievementsFooter } from "@/components/achievements-footer";
 import { CrtOverlay } from "@/components/crt-overlay";
 import { Konami } from "@/components/konami";
@@ -10,15 +10,16 @@ import { PRE_PAINT_SCRIPT } from "@/lib/crt";
 import { env } from "@/lib/env";
 import "./globals.css";
 
-const display = Press_Start_2P({
+const display = localFont({
+  src: "./fonts/PressStart2P-Regular.ttf",
   weight: "400",
-  subsets: ["latin"],
   variable: "--font-display",
   display: "swap",
 });
 
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
+const mono = localFont({
+  src: "./fonts/JetBrainsMono-Regular.ttf",
+  weight: "400",
   variable: "--font-mono",
   display: "swap",
 });

@@ -18,6 +18,7 @@ export interface Identity {
   /** Status dot label on the player card. */
   status: string;
   oneLiner: string;
+  creativeInterests: string;
   email: string;
 }
 
@@ -28,6 +29,7 @@ export interface Links {
   resume: string;
   resumePdf: string;
   sourceRepo: string;
+  youtube?: string;
 }
 
 export interface Role {
@@ -157,7 +159,9 @@ export const site: SiteConfig = {
     experienceYears: "4+ years",
     status: "online",
     oneLiner:
-      "Full-stack engineer building backend systems, AI-assisted workflows in TypeScript. Off the clock, a trophy hunter on PC, PlayStation and Xbox.",
+      "Full-stack engineer building backend systems and AI-assisted workflows in TypeScript. Off the clock, a trophy hunter on PC, PlayStation and Xbox.",
+    creativeInterests:
+      "I also enjoy video editing and creating content for YouTube.",
     email: "neerajnero9066@gmail.com",
   },
 
@@ -167,6 +171,7 @@ export const site: SiteConfig = {
     resume: "/resume",
     resumePdf: "/resume.pdf",
     sourceRepo: "https://github.com/NeerajNero/portfolio",
+    youtube: "https://www.youtube.com/@GameTechGuidess",
   },
 
   experience: [

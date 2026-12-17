@@ -20,7 +20,9 @@ All copy, links, lists and snapshot numbers live in `src/config/site.ts` as one 
 | `identity.status` | `string` | `"online"` — status dot label |
 | `identity.oneLiner` | `string` | `"Full-stack engineer building backend systems, AI-assisted workflows in TypeScript. Off the clock, a trophy hunter on PC, PlayStation and Xbox."` — meta description, player card and résumé |
 | `identity.email` | `string` | `"neerajnero9066@gmail.com"` |
+| `identity.creativeInterests` | `string` | `"I also enjoy video editing and creating content for YouTube."` — shown under Beyond code |
 | `links.github`, `linkedin` | `string` | full URLs |
+| `links.youtube` | `string?` | optional channel URL, shown on the player card when set |
 | `links.resume` | `string` | `"/resume"` |
 | `links.resumePdf` | `string` | `"/resume.pdf"` — the file must exist in `public/` at build time for the link to render |
 | `links.sourceRepo` | `string` | footer "source on GitHub" |
